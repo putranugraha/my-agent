@@ -1,0 +1,11 @@
+{"text":"Puterin lagu Payphone","action":"play_music","query":"payphone","source":"trial"}
+{"text":"kalau gitu puterin lagu Payphone","action":"play_music","query":"payphone","source":"trial"}
+{"text":"cara ganti lagu yaudah puterin lagu Payphone","action":"play_music","query":"payphone","source":"trial"}
+{"text":"Iris aku mau denger lagu dong","action":"request_music","query":"","source":"trial"}
+{"text":"putarin lagu dong","action":"request_music","query":"","source":"trial"}
+{"text":"kayaknya Starboy deh","action":"play_music","query":"starboy","source":"follow_up"}
+{"text":"yang Blinding Slide","action":"play_music","query":"blinding lights","source":"follow_up"}
+{"text":"bentar","action":"request_music","query":"","source":"follow_up"}
+{"text":"belum tau","action":"request_music","query":"","source":"follow_up"}
+{"text":"nggak jadi","action":"cancel","query":"","source":"trial"}
+

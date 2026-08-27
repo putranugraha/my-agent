@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iris-assistant"
+version = "0.1.0"
+description = "Asisten suara desktop sederhana untuk Windows"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pynput>=1.7.7,<2",
+    "pyttsx3>=2.90,<3",
+    "SpeechRecognition[audio]>=3.10,<4",
+    "yt-dlp>=2025.1.15",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+]
+
+[project.scripts]
+iris = "iris_assistant.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+pythonpath = ["src"]
+testpaths = ["tests"]
+
